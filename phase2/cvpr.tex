@@ -42,7 +42,7 @@ cao.yuanh@northeastern.edu
       }{%
         \fbox{\parbox[c][5.2cm][c]{0.96\textwidth}{\centering\large Screenshot of the web interface (fig/webui.png)}}%
       }
-      \captionof{figure}{The VulnScout web interface answering ``Our Java service runs Log4j 2.14.1. What should we fix first?''. Each tool call appears as a collapsible step above the answer, with a one-line summary of its result and the raw JSON, so the user can check what every statement is based on. The answer lists the affecting CVEs in risk order (known-exploited first), links each one to its NVD, KEV or EPSS record, and ends with the upgrade target that fixes all of them.}
+      \captionof{figure}{The VulnScout web interface answering ``Our Java service runs Log4j 2.14.1. What should we fix first?''. Each tool call appears as a collapsible step above the answer, with a one-line summary of its result and the raw JSON, so the user can check what every statement is based on. Here the expanded vulnerability lookup reports 10 affecting CVEs, 2 of them in CISA KEV, and the upgrade target 2.25.5 that fixes all of them. The written answer below it (scrolled out of view) lists the CVEs in this risk order and links each one to its NVD, KEV or EPSS record. The right panel selects the model and reasoning effort and shows the session cost.}
       \label{fig_teaser}
     \end{center}
 }]

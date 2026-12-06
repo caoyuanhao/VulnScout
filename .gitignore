@@ -27,3 +27,4 @@ outputs/lora*/
 
 # W&B run directories
 wandb/
+demo/raw/
